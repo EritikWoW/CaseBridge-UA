@@ -293,6 +293,13 @@
       "source_id": "bpd",
       "discovered_at": "2026-11-25T17:25:47.185510+00:00",
       "status": "pending_review"
+    },
+    {
+      "url": "https://legalaid.gov.ua/statti/proyekt-nakazu-pro-pilot-vidnovnogo-pravosuddya-za-uchastyu-veteraniv-vijny-podano-do-minyustu/",
+      "title": "Проєкт наказу про пілот відновного правосуддя за участю ветеранів війни подано до Мін’юсту",
+      "source_id": "bpd",
+      "discovered_at": "2026-12-03T07:51:12.271088+00:00",
+      "status": "pending_review"
     }
   ],
   "changes": [
@@ -379,7 +386,13 @@
       "observed_at": "2026-11-30T19:30:41.618783+00:00",
       "fingerprint": "91ee54777bc09ac9aa8c975e42443cb4eea075e1e460c56158dbec9a4ac76c0d",
       "status": "pending_review"
+    },
+    {
+      "source_id": "bpd",
+      "observed_at": "2026-12-03T07:51:12.271088+00:00",
+      "fingerprint": "fc1e3d1702fd103f3a41899fe19bc95342aba849877e3c7d6a6cf44c53388ec3",
+      "status": "pending_review"
     }
   ],
-  "updated_at": "2026-12-02T03:05:14.941682+00:00"
+  "updated_at": "2026-12-03T07:51:12.271088+00:00"
 }
