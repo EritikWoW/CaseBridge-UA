@@ -300,6 +300,13 @@
       "source_id": "bpd",
       "discovered_at": "2026-12-03T07:51:12.271088+00:00",
       "status": "pending_review"
+    },
+    {
+      "url": "https://legalaid.gov.ua/bez-kategoriyi/rezultaty-programy-vidnovnogo-pravosuddya-za-rik-ukladeno-184-ugody/",
+      "title": "Результати програми відновного правосуддя: за рік укладено 184 угоди",
+      "source_id": "bpd",
+      "discovered_at": "2026-12-24T14:06:28.103141+00:00",
+      "status": "pending_review"
     }
   ],
   "changes": [
@@ -398,7 +405,13 @@
       "observed_at": "2026-12-19T12:32:46.761374+00:00",
       "fingerprint": "dfa0d0f7be077c7364170d1bde31f8fa33512582d5f755811369ebdeb4242dcb",
       "status": "pending_review"
+    },
+    {
+      "source_id": "bpd",
+      "observed_at": "2026-12-24T14:06:28.103141+00:00",
+      "fingerprint": "fc90c4cfb0df893ef45997d83cb72718341629093cf6362660d46da7683cb3af",
+      "status": "pending_review"
     }
   ],
-  "updated_at": "2026-12-23T14:03:51.993120+00:00"
+  "updated_at": "2026-12-24T14:06:28.103141+00:00"
 }
